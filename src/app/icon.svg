@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="8" y="8" width="496" height="496" rx="116" fill="#0c0c0d" stroke="#f3f3f0" stroke-opacity="0.16" stroke-width="12"/>
+  <!-- Optically balanced geometric P echoing Archivo Black -->
+  <path d="M148 96h136c76 0 132 54 132 128s-56 128-132 128h-52v60c0 9-7 16-16 16h-56c-9 0-16-7-16-16V112c0-9 7-16 16-16Zm84 182h48c32 0 54-22 54-54s-22-54-54-54h-48v108Z" fill="#f3f3f0"/>
+  <!-- Signature #ff4a1c dot optically centered in the bowl counter -->
+  <circle cx="280" cy="224" r="34" fill="#ff4a1c"/>
+</svg>
